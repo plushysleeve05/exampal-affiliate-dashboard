@@ -45,7 +45,7 @@ const LinkGeneratorPage: React.FC = () => {
 
         {/* Generator */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-          <div className="card">
+          <div className="card no-bg">
             <div className="card-title"><LinkIcon size={15} /> Your Referral Link</div>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>

@@ -61,7 +61,7 @@ const WithdrawPage: React.FC = () => {
       <motion.div className="page-grid" variants={child}>
 
         {/* Withdrawal form */}
-        <div className="card">
+        <div className="card no-bg">
           <div className="card-title"><Wallet size={15} /> New Withdrawal</div>
 
           {submitted ? (

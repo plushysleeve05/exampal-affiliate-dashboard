@@ -34,7 +34,7 @@ const CalculatorPage: React.FC = () => {
       <motion.div className="page-grid" variants={child}>
 
         {/* Calculator panel */}
-        <div className="card">
+        <div className="card no-bg">
           <div className="card-title"><Calculator size={15} /> Configure Your Estimate</div>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
